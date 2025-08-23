@@ -81,6 +81,7 @@ PC用のスタイル
     display: block;
     float: right;
     padding: 0;
+    border: none;
   }
   #nav-sp{
     background-color: #ce933e;
@@ -98,10 +99,16 @@ PC用のスタイル
   #nav-sp li{
     list-style: none;
   }
+  #nav-sp li:hover{
+    text-decoration: underline;
+    color: #ffffff;
+  }
   #close{
     position: absolute;
     top: 20px;
     right: 20px;
+    background-color:transparent;
+    border: none;
   }
   #logo-sp{
     margin: 80px 0 30px 20px;
